@@ -28,6 +28,9 @@ function App() {
       <p className="read-the-docs">
         Click on the Vite and React logos to learn more
       </p>
+      <p>
+        created repo and pushed code in manual way
+      </p>
     </>
   )
 }
